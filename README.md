@@ -22,7 +22,8 @@ The two apps are independent
 ## 1. Clone the repository
 
 ```bash
-
+   git clone https://github.com/sunny-sk/vectorshift.git
+   cd vectorshift
 ```
 
 ## 2. Backend setup (FastAPI)
